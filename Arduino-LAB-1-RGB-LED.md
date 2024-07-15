@@ -25,7 +25,8 @@ Ensure your Arduino Nano BLE is correctly set up and you are familiar with using
    - Ensure that each LED pin (Red, Green, Blue) is connected via a resistor to the corresponding pins on the Arduino.
    - Ensure the common cathode of the RGB LED is properly connected to the ground.
 
-![RGB LED Wiring Diagram](https://github.com/user-attachments/assets/RGB_LED_Wiring.png)
+![325927605-7dd382d1-0213-4ddb-855c-dcc7f4305ab8](https://github.com/user-attachments/assets/394b572b-92f3-4a6f-b2c6-d02d9ea9bf9b)
+
 
 ## Arduino Sketch
 
