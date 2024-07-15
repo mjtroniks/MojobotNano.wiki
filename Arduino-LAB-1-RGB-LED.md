@@ -1,44 +1,55 @@
-# Arduino Lab 1: Basic RGB LED Control with Mojobot Nano
+# Creating Your First RGB LED Circuit with Raspberry Pi Pico and Arduino IDE
 
-In this tutorial, we will demonstrate how to control an RGB LED using the Arduino Nano BLE. This simple project introduces the concept of PWM (Pulse Width Modulation) to control the color and brightness of LEDs.
+To embark on creating your first RGB LED circuit, let's delve into understanding the components involved. A circuit serves as a path for electricity to flow, facilitating the conversion of electrical energy into another form.
 
-## Prerequisites
+![Circuit](https://github.com/mjtroniks/Mojobot/assets/91319956/7dd382d1-0213-4ddb-855c-dcc7f4305ab8)
 
-Ensure your Arduino Nano BLE is correctly set up and you are familiar with using the Arduino IDE.
+In this exercise, we'll be illuminating an RGB LED, which stands for Red, Green, Blue Light Emitting Diode. Unlike a standard LED, an RGB LED can emit light in multiple colors by adjusting the intensity of its red, green, and blue components.
 
-## Components Required
+## What We'll Build
 
-- Arduino Nano BLE
-- RGB LED
-- 220 Ohm resistors (3x)
-- Breadboard and jumper wires
+Our objective is to power an RGB LED connected to the Raspberry Pi Pico. The RGB LED has four legs, with one for each color (red, green, blue), and a common anode or cathode. 
+The LED we are going to use is called a common cathode, meaning the longer leg in the LED has to be connected to ground. The other connections are as follows:
 
-## Circuit Setup
+- RED: pin 22
+- GREEN: pin 21
+- BLUE: pin 20
 
-1. **RGB LED Pins Connection:**
-   - **Red:** Connect to pin A2 through a 220 Ohm resistor.
-   - **Green:** Connect to pin 10 through a 220 Ohm resistor.
-   - **Blue:** Connect to pin A3 through a 220 Ohm resistor.
-   - **Common Cathode (GND):** Connect to the GND pin on Arduino Nano BLE.
+![common cathode led](https://github.com/mjtroniks/Mojobot/assets/91319956/b2e0762e-d196-4860-862c-009f3b93c82d)
 
-2. **Wiring:**
-   - Ensure that each LED pin (Red, Green, Blue) is connected via a resistor to the corresponding pins on the Arduino.
-   - Ensure the common cathode of the RGB LED is properly connected to the ground.
+## Components:
+- Common cathode RGB diffused LED
+- Raspberry Pico/Pico W
+- 330 Ohm resistor (Through hole)
 
-![325927605-7dd382d1-0213-4ddb-855c-dcc7f4305ab8](https://github.com/user-attachments/assets/394b572b-92f3-4a6f-b2c6-d02d9ea9bf9b)
+## Instructions:
 
+1. **Establishing Power Connections:**
+    - The Raspberry Pi Pico will be powered by the USB port.
 
-## Arduino Sketch
+2. **Connecting the RGB LED:**
 
-Here's the Arduino code to control the RGB LED:
+![flat side rgb](https://github.com/mjtroniks/Mojobot/assets/91319956/0915762a-d910-4218-9526-aa3d16622fc1)
+
+   1. Connect the longest leg (common cathode) of the LED to ground on the breadboard. Connect the Raspberry Pi Pico ground to the breadboard ground. All ground connections are represented by a black wire which is a standard in electronics.
+   2. Take your RGB LED and place it on the breadboard. Each leg of the LED represents a color (red, green, blue), and one common leg. Connect the red leg, which is the one next to the flat side of the LED, to a 330 Ohm resistor and the other side of the resistor to pin 22. Repeat the connections using the above diagram describing the LED legs.
+
+![Single led_bb](https://github.com/mjtroniks/Mojobot/assets/91319956/686b899c-ca14-482c-9779-722ea30011c5)
+
+![Raspberry-Pi-PICO-Pinout-Diagram](https://github.com/mjtroniks/Mojobot/assets/91319956/ad953f26-816c-4566-9ecb-24fcaf4e861e)
+
+3. **Testing the Circuit:**
+    1. Once all connections are made, plug in your Pico via the USB cable and copy the following code to the Arduino IDE. This is the same code from the blink example. We are going to modify it by changing the `LED_PIN` parameter to the pin number for the RED LED.
+    2. Upload the code below by clicking on the top Menu "Upload".
+    3. After testing the RED LED blinking, we can test the Green and Blue LEDs by changing the `LED_PIN` values to 21 and 20, respectively.
 
 ```cpp
 // Define RGB LED pins
-const int redPin = A2;  // Red LED connected to digital pin A2
+const int redPin = A2;    // Red LED connected to digital pin 11
 const int greenPin = 10;  // Green LED connected to digital pin 10
-const int bluePin = A3;  // Blue LED connected to digital pin A3
+const int bluePin = A3;    // Blue LED connected to digital pin 9
 
-// Setup function runs once when you press reset or power the board
+// the setup function runs once when you press reset or power the board
 void setup() {
   // Set RGB LED pins as outputs
   pinMode(redPin, OUTPUT);
@@ -53,19 +64,14 @@ void setColor(int redValue, int greenValue, int blueValue) {
   analogWrite(bluePin, blueValue);
 }
 
-// Loop function runs over and over again forever
+// the loop function runs over and over again forever
 void loop() {
-  setColor(255, 0, 0);  // Set color to Red
-  delay(1000);           // Wait for a second
-  setColor(0, 255, 0);  // Set color to Green
-  delay(1000);           // Wait for a second
-  setColor(0, 0, 255);  // Set color to Blue
-  delay(1000);           // Wait for a second
+  setColor(255, 0, 0);  // Red
+  delay(1000);
+  setColor(0, 255, 0);  // Green
+  delay(1000);
+  setColor(0, 0, 255);  // Blue
+  delay(1000);
+  
 }
-Explanation
-setColor Function: This function adjusts the color of the RGB LED. The parameters redValue, greenValue, and blueValue determine the intensity of each color component by using PWM signals. PWM allows for fine control over the power output to the devices like LEDs.
-Loop Function: Cycles through three basic colors—red, green, and blue—each displayed for one second.
-Experimenting with Colors
-You can modify the setColor() function calls in the loop() to create different colors by mixing RGB values. Experimenting with various combinations will help you understand how different colors are formed using an RGB LED.
-
-This introduction to RGB LED control with the Arduino Nano BLE is a foundational skill that can be built upon for more complex projects involving visual feedback and user interaction in your robotics and IoT projects.
+```
