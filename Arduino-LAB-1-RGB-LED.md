@@ -34,8 +34,7 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
    1. Connect the longest leg (common cathode) of the LED to ground on the breadboard. Connect the Arduino nano 33 BLE ground to the breadboard ground. All ground connections are represented by a black wire which is a standard in electronics.
    2. Take your RGB LED and place it on the breadboard. Each leg of the LED represents a color (red, green, blue), and one common leg. Connect the red leg, which is the one next to the flat side of the LED, to a 330 Ohm resistor and the other side of the resistor to pin A2. Repeat the connections using the above diagram describing the LED legs.
 
-![Single led_bb](https://github.com/mjtroniks/Mojobot/assets/91319956/686b899c-ca14-482c-9779-722ea30011c5)
-
+![lab1_bb](https://github.com/user-attachments/assets/f593632f-3480-4042-ab29-455d0a585011)
 
 ![arduino-nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
 
