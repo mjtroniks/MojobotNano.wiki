@@ -76,6 +76,7 @@ void loop() {
   setRightColor(255, 255, 0);
   delay(1000);
 }
+```
 ### How It Works
 1. Pin Initialization:
 
