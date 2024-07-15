@@ -19,7 +19,7 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 ## Components:
 - Common cathode RGB diffused LED
-- Raspberry Pico/Pico W
+- Arduino nano 33 BLE
 - 330 Ohm resistor (Through hole)
 
 ## Instructions:
