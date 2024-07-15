@@ -29,14 +29,15 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 2. **Connecting the RGB LED:**
 
-![flat side rgb](https://github.com/mjtroniks/Mojobot/assets/91319956/0915762a-d910-4218-9526-aa3d16622fc1)
+![lab1_bb](https://github.com/user-attachments/assets/7a3e2ac0-d885-43f3-bc4b-03be027e5d5e)
 
-   1. Connect the longest leg (common cathode) of the LED to ground on the breadboard. Connect the Raspberry Pi Pico ground to the breadboard ground. All ground connections are represented by a black wire which is a standard in electronics.
-   2. Take your RGB LED and place it on the breadboard. Each leg of the LED represents a color (red, green, blue), and one common leg. Connect the red leg, which is the one next to the flat side of the LED, to a 330 Ohm resistor and the other side of the resistor to pin 22. Repeat the connections using the above diagram describing the LED legs.
+   1. Connect the longest leg (common cathode) of the LED to ground on the breadboard. Connect the Arduino nano 33 BLE ground to the breadboard ground. All ground connections are represented by a black wire which is a standard in electronics.
+   2. Take your RGB LED and place it on the breadboard. Each leg of the LED represents a color (red, green, blue), and one common leg. Connect the red leg, which is the one next to the flat side of the LED, to a 330 Ohm resistor and the other side of the resistor to pin A2. Repeat the connections using the above diagram describing the LED legs.
 
 ![Single led_bb](https://github.com/mjtroniks/Mojobot/assets/91319956/686b899c-ca14-482c-9779-722ea30011c5)
 
-![Raspberry-Pi-PICO-Pinout-Diagram](https://github.com/mjtroniks/Mojobot/assets/91319956/ad953f26-816c-4566-9ecb-24fcaf4e861e)
+
+![arduino-nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
 
 3. **Testing the Circuit:**
     1. Once all connections are made, plug in your Pico via the USB cable and copy the following code to the Arduino IDE. This is the same code from the blink example. We are going to modify it by changing the `LED_PIN` parameter to the pin number for the RED LED.
