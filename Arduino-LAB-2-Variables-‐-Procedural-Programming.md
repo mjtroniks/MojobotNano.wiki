@@ -1,8 +1,8 @@
-In this tutorial, we will explore how to control RGB LEDs on the Mojobot Nano, utilizing Arduino Nano 33 BLE. This exercise will help you understand how to manipulate colors using digital signals in an Arduino environment.
+This tutorial will guide you through controlling RGB LEDs on the Mojobot Nano using Arduino Nano 33 BLE without using functions. By directly implementing control within the `loop()`, this method simplifies the sketch but reduces modularity.
 
 ## Prerequisites
 
-Ensure your Arduino IDE is set up and that you're familiar with the basics of uploading sketches. Your Mojobot Nano should be connected, and the Arduino Nano 33 BLE environment should be configured.
+Make sure your Arduino IDE is set up and you're familiar with uploading sketches. Connect your Mojobot Nano and ensure the Arduino Nano 33 BLE environment is configured.
 
 ## Components
 
@@ -45,56 +45,28 @@ void setup() {
   pinMode(rightBluePin, OUTPUT);
 }
 
-// Helper function to set color for left RGB LED
-void setLeftColor(int redValue, int greenValue, int blueValue) {
-  analogWrite(leftRedPin, redValue);
-  analogWrite(leftGreenPin, greenValue);
-  analogWrite(leftBluePin, blueValue);
-}
-
-// Helper function to set color for right RGB LED
-void setRightColor(int redValue, int greenValue, int blueValue) {
-  analogWrite(rightRedPin, redValue);
-  analogWrite(rightGreenPin, greenValue);
-  analogWrite(rightBluePin, blueValue);
-}
-
 void loop() {
   // Set Left LED to Red
-  setLeftColor(255, 0, 0);  
+  analogWrite(leftRedPin, 255);  
+  analogWrite(leftGreenPin, 0);  
+  analogWrite(leftBluePin, 0);
   delay(1000);
 
   // Set Right LED to Blue
-  setRightColor(0, 0, 255);  
+  analogWrite(rightRedPin, 0);  
+  analogWrite(rightGreenPin, 0);  
+  analogWrite(rightBluePin, 255);
   delay(1000);
 
   // Set Left LED to Green
-  setLeftColor(0, 255, 0);  
+  analogWrite(leftRedPin, 0);  
+  analogWrite(leftGreenPin, 255);  
+  analogWrite(leftBluePin, 0);
   delay(1000);
 
   // Set Right LED to Yellow (Red + Green)
-  setRightColor(255, 255, 0);
+  analogWrite(rightRedPin, 255);  
+  analogWrite(rightGreenPin, 255);  
+  analogWrite(rightBluePin, 0);
   delay(1000);
 }
-```
-### How It Works
-1. Pin Initialization:
-
-- Each pin connected to the RGB LEDs is set as an output using pinMode().
-
-2. Color Control Functions:
-
-- setLeftColor and setRightColor functions use analogWrite() to control the intensity of each LED. RGB color mixing is achieved by adjusting the intensity of the red, green, and blue components.
-
-3. Loop Behavior:
-
-- The sketch alternately changes the colors of the left and right LEDs, demonstrating how to mix colors using PWM signals.
-
-### Test Your Setup
-After uploading the sketch, observe the changes in LED colors. You should see the left and right LEDs changing colors between red, green, blue, and yellow.
-
-### Extending This Lab
-Try creating more colors and sequences to fully explore RGB color mixing. Introduce buttons or sensors to change colors dynamically based on external inputs.
-
-### Conclusion
-This lab provides a foundational understanding of controlling RGB LEDs with Arduino. It opens up possibilities for creating interactive projects that require visual feedback through colorful LED displays.
