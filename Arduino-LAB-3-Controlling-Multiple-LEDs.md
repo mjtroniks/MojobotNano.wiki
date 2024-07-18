@@ -126,6 +126,7 @@ void pwmBlue() {
   Serial.println("Blue PWM Decrease completed.");
   Serial.println("Blue LED PWM completed.");
 }
+```
 ##### 2. PWM Control for Red LEDs
 ```cpp
 const int ledRL = A2; // Red LED for RGB Left (PWM-capable pin)
