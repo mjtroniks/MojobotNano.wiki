@@ -19,11 +19,11 @@ Refer to the README of the MojoBot Nano repository [here](https://github.com/mjt
 
 1. **Connect LEDs to Arduino Nano 33 BLE:**
    - Insert each LED into the breadboard.
-   - Connect the longer leg (anode) of each LED to a digital pin on the Arduino Nano 33 BLE (e.g., D2, D3, D4).
+   - Connect the longer leg (anode) of each LED to separate digital pins on the Arduino Nano 33 BLE (e.g., D2, D3, D4).
    - Connect the shorter leg (cathode) of each LED to a current-limiting resistor (e.g., 220 ohms).
    - Connect the other end of each resistor to the ground (GND) pin on the Arduino Nano 33 BLE.
 
-   Make sure each LED and its resistor are connected in series.
+   Ensure each LED and its resistor are connected correctly.
 
 2. **Verify Connections:**
    - Double-check all connections to ensure there are no loose wires or incorrect connections.
@@ -36,24 +36,28 @@ Now, let's write the Arduino sketch to control these LEDs in sequence.
 // Arduino Nano 33 BLE Multiple LEDs Control
 
 // Define the pins for LEDs
-int ledPins[] = {2, 3, 4}; // Replace with your chosen digital pins
-
-// Number of LEDs
-int numLEDs = sizeof(ledPins) / sizeof(ledPins[0]);
+const int ledPin1 = 2; // Replace with your chosen digital pin
+const int ledPin2 = 3; // Replace with your chosen digital pin
+const int ledPin3 = 4; // Replace with your chosen digital pin
 
 void setup() {
-  // Initialize each LED pin as an output
-  for (int i = 0; i < numLEDs; i++) {
-    pinMode(ledPins[i], OUTPUT);
-  }
+  // Initialize LED pins as outputs
+  pinMode(ledPin1, OUTPUT);
+  pinMode(ledPin2, OUTPUT);
+  pinMode(ledPin3, OUTPUT);
 }
 
 void loop() {
   // Turn each LED on and off in sequence
-  for (int i = 0; i < numLEDs; i++) {
-    digitalWrite(ledPins[i], HIGH); // Turn the LED on
-    delay(500);                     // Wait for 500 milliseconds (0.5 seconds)
-    digitalWrite(ledPins[i], LOW);  // Turn the LED off
-    delay(500);                     // Wait for 500 milliseconds
-  }
+  digitalWrite(ledPin1, HIGH); // Turn LED 1 on
+  delay(500);                   // Wait for 500 milliseconds (0.5 seconds)
+  digitalWrite(ledPin1, LOW);  // Turn LED 1 off
+
+  digitalWrite(ledPin2, HIGH); // Turn LED 2 on
+  delay(500);                   // Wait for 500 milliseconds
+  digitalWrite(ledPin2, LOW);  // Turn LED 2 off
+
+  digitalWrite(ledPin3, HIGH); // Turn LED 3 on
+  delay(500);                   // Wait for 500 milliseconds
+  digitalWrite(ledPin3, LOW);  // Turn LED 3 off
 }
