@@ -1,63 +1,103 @@
+# Arduino Nano 33 BLE Tutorial: Controlling Common Cathode RGB LEDs with PWM
+
+## Introduction to PWM
+
+PWM (Pulse Width Modulation) is a technique used to simulate analog output using digital means. It works by rapidly switching a digital signal on and off at varying intervals and duty cycles. For LEDs, PWM allows us to control their brightness by adjusting the duty cycle of the signal.
+
 ## Introduction
 
-In this tutorial, we will learn how to control multiple LEDs using the Arduino Nano 33 BLE board. This board offers Bluetooth connectivity along with various sensors and peripherals, making it suitable for IoT and robotics projects.
-
-### Prerequisites
-
-Before starting this tutorial, ensure you have the following:
-- Arduino Nano 33 BLE board
-- USB cable for Arduino Nano 33 BLE
-- LEDs (multiple, any color)
-- Resistors (appropriate for your LEDs, usually 220 ohms)
-- Breadboard and jumper wires
+In this tutorial, we will learn how to control the brightness of common cathode RGB LEDs using PWM with the Arduino Nano 33 BLE board. This board offers Bluetooth connectivity along with various sensors and peripherals, making it suitable for IoT and robotics projects.
 
 ### Specifications of MojoBot Nano (Refer to README)
 
 Refer to the README of the MojoBot Nano repository [here](https://github.com/mjtroniks/MojobotNano) for specific details about the robot's components and pinouts relevant to this tutorial.
 
-## Step 1: Setting Up the Hardware
+### Pin Configuration for RGB LEDs
 
-1. **Connect LEDs to Arduino Nano 33 BLE:**
-   - Insert each LED into the breadboard.
-   - Connect the longer leg (anode) of each LED to separate digital pins on the Arduino Nano 33 BLE (e.g., D2, D3, D4).
-   - Connect the shorter leg (cathode) of each LED to a current-limiting resistor (e.g., 220 ohms).
-   - Connect the other end of each resistor to the ground (GND) pin on the Arduino Nano 33 BLE.
+- **Left LEDs:**
+  - Red: A2
+  - Blue: A3
+  - Green: D10
+  
+- **Right LEDs:**
+  - Red: D11
+  - Blue: A6
+  - Green: A7
 
-   Ensure each LED and its resistor are connected correctly.
+### Arduino Nano 33 BLE Pin Mapping
+const int ledRL = A2; // Red LED for RGB Left (PWM-capable pin)
+const int ledBL = A3; // Blue LED for RGB Left (PWM-capable pin)
+const int ledGL = 10;  // Green LED for RGB Left (PWM-capable pin)
 
-2. **Verify Connections:**
-   - Double-check all connections to ensure there are no loose wires or incorrect connections.
+const int ledRR = 11; // Red LED for RGB Right (PWM-capable pin)
+const int ledBR = A6; // Blue LED for RGB Right (PWM-capable pin)
+const int ledGR = A7; // Green LED for RGB Right (PWM-capable pin)
 
-## Step 2: Writing the Arduino Sketch
-
-Now, let's write the Arduino sketch to control these LEDs in sequence.
-
-```cpp
-// Arduino Nano 33 BLE Multiple LEDs Control
-
-// Define the pins for LEDs
-const int ledPin1 = 2; // Replace with your chosen digital pin
-const int ledPin2 = 3; // Replace with your chosen digital pin
-const int ledPin3 = 4; // Replace with your chosen digital pin
-
+const int dutyStep = 5; // Step size for changing the duty cycle
 void setup() {
-  // Initialize LED pins as outputs
-  pinMode(ledPin1, OUTPUT);
-  pinMode(ledPin2, OUTPUT);
-  pinMode(ledPin3, OUTPUT);
+  pinMode(ledRL, OUTPUT);
+  pinMode(ledBL, OUTPUT);
+  pinMode(ledGL, OUTPUT);
+  
+  pinMode(ledRR, OUTPUT);
+  pinMode(ledBR, OUTPUT);
+  pinMode(ledGR, OUTPUT);
+}
+void loop() {
+  // PWM control for Red LEDs (Left and Right)
+  pwmRed();
+
+  // PWM control for Blue LEDs (Left and Right)
+  pwmBlue();
+
+  // PWM control for Green LEDs (Left and Right)
+  pwmGreen();
 }
 
-void loop() {
-  // Turn each LED on and off in sequence
-  digitalWrite(ledPin1, HIGH); // Turn LED 1 on
-  delay(500);                   // Wait for 500 milliseconds (0.5 seconds)
-  digitalWrite(ledPin1, LOW);  // Turn LED 1 off
+void pwmRed() {
+  // Increase the duty cycle gradually for Red LEDs
+  for (int dutyCycle = 0; dutyCycle <= 255; dutyCycle += dutyStep) {
+    analogWrite(ledRL, dutyCycle);
+    analogWrite(ledRR, dutyCycle);
+    delay(5);
+  }
 
-  digitalWrite(ledPin2, HIGH); // Turn LED 2 on
-  delay(500);                   // Wait for 500 milliseconds
-  digitalWrite(ledPin2, LOW);  // Turn LED 2 off
+  // Decrease the duty cycle gradually for Red LEDs
+  for (int dutyCycle = 255; dutyCycle >= 0; dutyCycle -= dutyStep) {
+    analogWrite(ledRL, dutyCycle);
+    analogWrite(ledRR, dutyCycle);
+    delay(5);
+  }
+}
 
-  digitalWrite(ledPin3, HIGH); // Turn LED 3 on
-  delay(500);                   // Wait for 500 milliseconds
-  digitalWrite(ledPin3, LOW);  // Turn LED 3 off
+void pwmBlue() {
+  // Increase the duty cycle gradually for Blue LEDs
+  for (int dutyCycle = 0; dutyCycle <= 255; dutyCycle += dutyStep) {
+    analogWrite(ledBL, dutyCycle);
+    analogWrite(ledBR, dutyCycle);
+    delay(5);
+  }
+
+  // Decrease the duty cycle gradually for Blue LEDs
+  for (int dutyCycle = 255; dutyCycle >= 0; dutyCycle -= dutyStep) {
+    analogWrite(ledBL, dutyCycle);
+    analogWrite(ledBR, dutyCycle);
+    delay(5);
+  }
+}
+
+void pwmGreen() {
+  // Increase the duty cycle gradually for Green LEDs
+  for (int dutyCycle = 0; dutyCycle <= 255; dutyCycle += dutyStep) {
+    analogWrite(ledGL, dutyCycle);
+    analogWrite(ledGR, dutyCycle);
+    delay(5);
+  }
+
+  // Decrease the duty cycle gradually for Green LEDs
+  for (int dutyCycle = 255; dutyCycle >= 0; dutyCycle -= dutyStep) {
+    analogWrite(ledGL, dutyCycle);
+    analogWrite(ledGR, dutyCycle);
+    delay(5);
+  }
 }
