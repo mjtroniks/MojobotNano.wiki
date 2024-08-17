@@ -26,8 +26,6 @@ In this tutorial, we'll learn how to use a line-detection sensor for tracking th
 
 ![line following](https://github.com/mjtroniks/Mojobot/assets/91319956/d44f72e2-8e0d-4169-aff6-ab3fa0f8c0d4)
 
-![Line following](https://github.com/mjtroniks/Mojobot/assets/91319956/0d6ea19a-af59-4fe6-8a15-785627b8b118)
-
 ![Arduino-Nano-33-BLE-Pinout](https://github.com/mjtroniks/Mojobot/assets/91319956/03d0e093-7ac4-4c03-9206-4dcfbd7754cb)
 
 ## Understanding the Code
