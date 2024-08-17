@@ -53,6 +53,7 @@ const int rightSensorPin = D4;
 const int leftRedLedPin = A2;
 const int leftBlueLedPin = A3;
 const int leftGreenLedPin = D10;
+
 const int rightRedLedPin = D11;
 const int rightBlueLedPin = A6;
 const int rightGreenLedPin = A7;
@@ -100,7 +101,7 @@ void loop() {
     } else if (trackingState == 1) {
         Serial.println("Right sensor triggered");
         digitalWrite(leftRedLedPin, LOW);
-        digitalWrite(leftBlueLedPin, HIGH);
+        digitalWrite(leftBlueLedPin, LOW);
         digitalWrite(leftGreenLedPin, LOW);
         digitalWrite(rightRedLedPin, HIGH);
         digitalWrite(rightBlueLedPin, LOW);
@@ -112,17 +113,17 @@ void loop() {
         digitalWrite(leftBlueLedPin, LOW);
         digitalWrite(leftGreenLedPin, LOW);
         digitalWrite(rightRedLedPin, LOW);
-        digitalWrite(rightBlueLedPin, HIGH);
+        digitalWrite(rightBlueLedPin, LOW);
         digitalWrite(rightGreenLedPin, LOW);
 
     } else if (trackingState == 11) {
         Serial.println("Line detected");
         digitalWrite(leftRedLedPin, HIGH);
-        digitalWrite(leftBlueLedPin, HIGH);
-        digitalWrite(leftGreenLedPin, LOW);
+        digitalWrite(leftBlueLedPin, LOW);
+        digitalWrite(leftGreenLedPin, HIGH);
         digitalWrite(rightRedLedPin, HIGH);
-        digitalWrite(rightBlueLedPin, HIGH);
-        digitalWrite(rightGreenLedPin, LOW);
+        digitalWrite(rightBlueLedPin, LOW);
+        digitalWrite(rightGreenLedPin, HIGH);
     }
 
     delay(100); // Adjust the delay as necessary
