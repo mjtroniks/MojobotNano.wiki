@@ -86,7 +86,7 @@ void loop() {
 }
 ```
 ## Code Explanation
-1. Library Inclusions and Pin Definitions
+### 1. Library Inclusions and Pin Definitions
 ```cpp
 #include <Arduino.h>
 
@@ -98,7 +98,7 @@ const int motor2_dir_pin = D9;
 ```
 - #include <Arduino.h>: Includes the core Arduino library.
 - Pin Definitions: Constants define the GPIO pins connected to the motor driver's PWM and direction inputs.
-2. Setup Function
+### 2. Setup Function
 ```cpp
 void setup() {
   pinMode(motor1_pwm_pin, OUTPUT);
@@ -113,7 +113,7 @@ void setup() {
 
 ```
 - setup(): Initializes motor pins as outputs and sets the PWM frequency for the motors.
-3. Motor Control Function
+### 3. Motor Control Function
 ```cpp
 void motorsSpeed(int left_wheel_speed, int right_wheel_speed) {
   // Set direction for Motor 1 based on speed
@@ -143,7 +143,7 @@ void motorsSpeed(int left_wheel_speed, int right_wheel_speed) {
 }
 ```
 - motorsSpeed(): Controls the speed and direction of the motors by setting the appropriate PWM values and direction pins.
-4. Main Loop
+### 4. Main Loop
 ```cpp
 void loop() {
   // Example usage
