@@ -96,8 +96,8 @@ const int motor1_dir_pin = D8;
 const int motor2_pwm_pin = D6;
 const int motor2_dir_pin = D9;
 ```
-#include <Arduino.h>: Includes the core Arduino library.
-Pin Definitions: Constants define the GPIO pins connected to the motor driver's PWM and direction inputs.
+- #include <Arduino.h>: Includes the core Arduino library.
+- Pin Definitions: Constants define the GPIO pins connected to the motor driver's PWM and direction inputs.
 2. Setup Function
 ```cpp
 void setup() {
@@ -112,7 +112,7 @@ void setup() {
 }
 
 ```
-setup(): Initializes motor pins as outputs and sets the PWM frequency for the motors.
+- setup(): Initializes motor pins as outputs and sets the PWM frequency for the motors.
 3. Motor Control Function
 ```cpp
 void motorsSpeed(int left_wheel_speed, int right_wheel_speed) {
@@ -142,7 +142,7 @@ void motorsSpeed(int left_wheel_speed, int right_wheel_speed) {
   analogWrite(motor2_pwm_pin, right_pwm_value);
 }
 ```
-motorsSpeed(): Controls the speed and direction of the motors by setting the appropriate PWM values and direction pins.
+- motorsSpeed(): Controls the speed and direction of the motors by setting the appropriate PWM values and direction pins.
 4. Main Loop
 ```cpp
 void loop() {
@@ -153,5 +153,5 @@ void loop() {
   delay(2000); // Delay for 2 seconds
 }
 ```
-loop(): Demonstrates motor control with different speed values and delays.
+- loop(): Demonstrates motor control with different speed values and delays.
 This tutorial shows how to use functions and PWM to control motor speed and direction on the Arduino Nano 33 BLE.
