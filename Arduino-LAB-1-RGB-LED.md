@@ -45,7 +45,9 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 ### Testing on Mojobot Pico
 
-We will program the Connections are the Left LED with the pins descriptions as shown in the diagram. Connections internally are the same as described in the circuit above. We just need to upload the code to the robot no connections are necessary.
+We will control the Left LED with the pin descriptions as shown in the diagram below. Connections internally are the same as described in the breadboard circuit above. 
+
+We just need to upload the code to the robot no connections are necessary.
 
 ![front](https://github.com/user-attachments/assets/174cf239-2c81-4dd0-9611-aeaaafeb039e)
 
