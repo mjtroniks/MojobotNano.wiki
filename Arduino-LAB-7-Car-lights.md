@@ -24,7 +24,7 @@ Blue: A6
 
 ## PWM Considerations:
 
-Only 4 PWM channels can be used at a time therefore only red left and right and green left and right are enabled in the code example. 
+Only 4 PWM channels can be used at a time therefore only red left and right and green left and right are enabled in the code example. Only the left blue Led will turn on during PWM. However, both blue LEDs will turn on when using digital write.
 
 ## Hardware Connections
 
