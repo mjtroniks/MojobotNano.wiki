@@ -9,6 +9,8 @@ In this lab, we will learn about functions in Arduino. Functions are an essentia
 - Implement and call functions in an Arduino sketch
 - Pass parameters to functions and return values
 
+![arduino-nano-33-ble-pinout](https://github.com/user-attachments/assets/bcbcaa84-25a1-4b75-8ee9-bfe57a69727e)
+
 ## Materials
 
 - Arduino Nano 33 BLE
