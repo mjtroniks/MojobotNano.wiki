@@ -16,6 +16,9 @@ This tutorial guides you through measuring distance using an ultrasonic sensor w
 - Ultrasonic sensor VCC to 3V3 pin on the Nano 33 BLE.
 - Power using a USB cable.
 
+![front](https://github.com/user-attachments/assets/19a80f37-f88e-471a-b711-c410fe5aeef7)
+
+
 ## Testing Procedure
 To test the setup, open the Arduino IDE, upload the code to the Arduino Nano 33 BLE, and open the Serial Monitor. The program will then start measuring distance and display it in the Serial Monitor.
 
@@ -63,6 +66,10 @@ void loop() {
     Serial.println(" cm");
     delay(100);  // Adjust sleep duration as needed
 }
+```
+### Expected result:
+
+By placing a solid object in front of the ultrasonic sensor and move the object away from the sensor gradually. You should be able to observe the distance in the serial monitor changing.
 
 ### Understanding the Code
 
