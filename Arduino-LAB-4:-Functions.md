@@ -121,6 +121,11 @@ int blinkLed(int pin, int delayTime) {
     return 2 * delayTime;    // Return the total blink time
 }
 ```
+### Results
+
+
+https://github.com/user-attachments/assets/ef95b890-afe7-4a1b-ae16-bed710cf744d
+
 
 ## Conclusion
 
