@@ -68,6 +68,7 @@ Control flow methods are fundamental programming concepts that allow us to contr
      - Red: D11
      - Green: A7
      - Blue: A6
+![front](https://github.com/user-attachments/assets/9e13c529-84eb-4732-b7cb-90062af1d652)
 
 3. **Concepts Covered:**
    - PWM (Pulse Width Modulation) for LED brightness control
