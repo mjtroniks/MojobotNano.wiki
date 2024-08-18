@@ -20,7 +20,9 @@ This tutorial guides you through measuring distance using an ultrasonic sensor w
 
 
 ## Testing Procedure
-To test the setup, open the Arduino IDE, upload the code to the Arduino Nano 33 BLE, and open the Serial Monitor. The program will then start measuring distance and display it in the Serial Monitor.
+- To test the setup, open the Arduino IDE, upload the code to the Arduino Nano 33 BLE, and open the Serial Monitor. The program will then start measuring distance and display it in the Serial Monitor.
+- Make sure the Baud rate matched the one in the example code.
+- Distances lower than 2 cm tend to result in random numbers due to the sensor sensitivity limitations. Measurements can be from 2cm to 2.5m max refer to the ultrasonic sensor datasheet.
 
 ## Code Explanation
 ```cpp
