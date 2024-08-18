@@ -29,6 +29,9 @@ Blue: A6
 
 ![front](https://github.com/user-attachments/assets/5ce54b3a-6bb1-4b4c-bee9-47838f82836b)
 
+## Upload troubleshoot:
+
+Reset might need to be pressed twice in order to enable the serial port. After pressing reset twice the Orange led should blink and then procced to upoad the code to the Arduino 33 BLE 
 
 ## Code Explanation
 
