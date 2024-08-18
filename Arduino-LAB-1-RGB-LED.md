@@ -36,7 +36,10 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 ![lab1_bb](https://github.com/user-attachments/assets/f593632f-3480-4042-ab29-455d0a585011)
 
-![arduino-nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
+![arduino-
+![front](https://github.com/user-attachments/assets/e46fb3c8-ee9e-4c33-82e0-bceb53548a97)
+nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
+
 
 3. **Testing the Circuit:**
     1. Once all connections are made, plug in your Pico via the USB cable and copy the following code to the Arduino IDE. This is the same code from the blink example. We are going to modify it by changing the `LED_PIN` parameter to the pin number for the RED LED.
