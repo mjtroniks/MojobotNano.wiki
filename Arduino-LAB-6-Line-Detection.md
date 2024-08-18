@@ -38,8 +38,8 @@ In this tutorial, we'll learn how to use a line-detection sensor for tracking th
 - **Main Loop:**
   - If the left sensor detects black (tracking_state == 1), the left LED is turned ON (Red) and the right LED OFF .
   - If the right sensor detects black (tracking_state == 10), the right LED is turned ON (Red) and the left LED OFF.
-  - If both sensors detect black (tracking_state == 11), both LEDs are turned ON(Green).
-  - If both sensors detect white (tracking_state == 00), both LEDs are turned ON(Yellow).
+  - If both sensors detect black (tracking_state == 11), both LEDs are turned ON(Yellow).
+  - If both sensors detect white (tracking_state == 00), both LEDs are turned ON(Green).
 ![front](https://github.com/user-attachments/assets/602e22ea-06ab-4909-b2aa-57fe50b89390)
 ## Example Code
 
@@ -146,5 +146,12 @@ The getTracking function reads the states of the left and right sensors and retu
 
 Reads the tracking state and prints debug information.
 Turns LEDs on or off based on the tracking state.
+
+### Expected result:
+
+
+https://github.com/user-attachments/assets/d76f5990-57e3-49e2-9c3b-218553756f96
+
+
 
 This tutorial demonstrates how to connect and program a line-detection sensor with the Arduino Nano 33 BLE to track lines and control LEDs accordingly.
