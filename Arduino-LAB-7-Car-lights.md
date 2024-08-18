@@ -18,7 +18,6 @@ This tutorial explains how to control RGB LEDs using C++ on the Arduino Nano 33 
 
 ![front](https://github.com/user-attachments/assets/5ce54b3a-6bb1-4b4c-bee9-47838f82836b)
 
-![Arduino-Nano-33-BLE-Pinout](https://github.com/mjtroniks/Mojobot/assets/91319956/03d0e093-7ac4-4c03-9206-4dcfbd7754cb)
 
 ## Code Explanation
 
