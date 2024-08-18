@@ -18,6 +18,7 @@ Before you can upload the sketch to the Arduino Nano BLE, you need to configure 
 3. **Select the Port:** Go to `Tools > Port` and select the COM port that your Arduino Nano BLE is connected to.
 4. **Click on upload** the example below (if the upload is not successful continue to step 5)
 5. **Troubleshoot upload** Some boards require you to press reset twice very fast, following this step the orange LED blinks slowly. Then click on upload program. 
+![top](https://github.com/user-attachments/assets/bde9b821-e4aa-4436-98a5-8baed3741cba)
 
 ## Blink Program
 
