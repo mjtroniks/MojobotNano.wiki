@@ -21,6 +21,12 @@ To follow this tutorial, you'll need the following components:
 - **Direction Pin:** Connect the direction pin of Motor 1 to Pin D8 on the Arduino Nano 33 BLE.
 - **Motor Terminals:** Connect the motor terminals to the corresponding M1+ and M1- pins on the motor driver.
 
+### Safety precautions:
+
+Ensure the robot is on the provided stand when testing to avoid damage from falling from a high surface.
+
+![car on stand](https://github.com/user-attachments/assets/697422bb-4f66-46d1-93a5-a9dd642ec2ba)
+
 ### Motor 2 Connections
 
 - **PWM Pin:** Connect the PWM pin of Motor 2 to Pin D6 on the Arduino Nano 33 BLE.
