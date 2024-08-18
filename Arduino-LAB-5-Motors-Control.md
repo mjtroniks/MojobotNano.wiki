@@ -27,6 +27,20 @@ To follow this tutorial, you'll need the following components:
 - **Direction Pin:** Connect the direction pin of Motor 2 to Pin D9 on the Arduino Nano 33 BLE.
 - **Motor Terminals:** Connect the motor terminals to the corresponding M2+ and M2- pins on the motor driver.
 
+![back](https://github.com/user-attachments/assets/04c9ef15-574b-4aab-87a9-da4418539010)
+
+## Motors Control Parameters:
+
+- Motors speed limit 
+The values for the pulse width modulation have been mapped from 0 to 255(due to 8 bit ADC resolution 256 combinations in digital form) to 0 to 100 to have more manageable values.
+
+In the example below we will experiment the speed set at 30 for left and right motors which corresponds to forward as described below.
+
+Stop         0
+Full Speed   100
+Forward      Positive value from 1 to 100 (Minimum speed to move the motors typically above 10)
+Backward     Negative value from 1 to 100 (Minimum speed to move the motors typically above 10)
+
 ## Example Code
 
 ```cpp
@@ -154,4 +168,15 @@ void loop() {
 }
 ```
 - loop(): Demonstrates motor control with different speed values and delays.
+
+### Expected result:
+
+The robot car should move forward then pause for 2 seconds and continue. 
+
+Experiment changing the values for the speed and direction. Positive value makes the wheels turn forward and negative backward.
+
+
+https://github.com/user-attachments/assets/6864c09c-8b8b-47fa-864b-494c93c35090
+
+
 This tutorial shows how to use functions and PWM to control motor speed and direction on the Arduino Nano 33 BLE.
