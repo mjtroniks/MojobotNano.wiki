@@ -16,8 +16,8 @@ Before you can upload the sketch to the Arduino Nano BLE, you need to configure 
 1. **Connect the Arduino Nano BLE to Your Computer:** Use a USB cable to connect your Arduino Nano BLE to your computer. The device should power on automatically.
 2. **Select the Board:** Open the Arduino IDE, go to the Tools menu, then select `Board: "Arduino Nano 33 BLE"`.
 3. **Select the Port:** Go to `Tools > Port` and select the COM port that your Arduino Nano BLE is connected to.
-4. **Click on upload the example below (if the upload is not successful continue to step 5)
-5. **Some boards require you to press reset twice very fast, following this step the orange LED blinks slowly. Then click on upload program. 
+4. **Click on upload** the example below (if the upload is not successful continue to step 5)
+5. **Troubleshoot upload** Some boards require you to press reset twice very fast, following this step the orange LED blinks slowly. Then click on upload program. 
 
 ## Blink Program
 
