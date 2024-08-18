@@ -38,7 +38,7 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 ![arduino-
 ![front](https://github.com/user-attachments/assets/e46fb3c8-ee9e-4c33-82e0-bceb53548a97)
-nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
+![nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
 
 
 3. **Testing the Circuit:**
