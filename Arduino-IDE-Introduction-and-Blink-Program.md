@@ -44,3 +44,9 @@ void loop() {
   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off
   delay(1000);                       // wait for a second
 }
+```
+### Expected result:
+
+https://github.com/user-attachments/assets/3e1846d6-bcd3-44c8-9ef0-94f04e61c0ce
+
+
