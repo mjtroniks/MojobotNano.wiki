@@ -123,6 +123,8 @@ int blinkLed(int pin, int delayTime) {
 ```
 ### Results
 
+We can observe in the video the expected output. Notice the microcontroller has the opposite direction in the picture and in the video use the USB port for guidance.
+
 ![top](https://github.com/user-attachments/assets/b92c52c1-58c1-4534-85e3-a5c8b469f3ab)
 
 https://github.com/user-attachments/assets/2dd0b695-00ed-4005-aeef-7dbeeb4ca6ae
