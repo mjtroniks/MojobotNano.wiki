@@ -10,12 +10,13 @@ In this exercise, we'll be illuminating an RGB LED, which stands for Red, Green,
 
 Our objective is to power an RGB LED connected to the Raspberry Pi Pico. The RGB LED has four legs, with one for each color (red, green, blue), and a common anode or cathode. 
 The LED we are going to use is called a common cathode, meaning the longer leg in the LED has to be connected to ground. The other connections are as follows:
-
+ 
 - RED: pin 22
 - GREEN: pin 21
 - BLUE: pin 20
 
 ![common cathode led](https://github.com/mjtroniks/Mojobot/assets/91319956/b2e0762e-d196-4860-862c-009f3b93c82d)
+
 
 ## Components:
 - Common cathode RGB diffused LED
@@ -37,14 +38,19 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 ![lab1_bb](https://github.com/user-attachments/assets/f593632f-3480-4042-ab29-455d0a585011)
 
 ![arduino-
-![front](https://github.com/user-attachments/assets/e46fb3c8-ee9e-4c33-82e0-bceb53548a97)
-![nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
 
+![nano-33-ble-pinout](https://github.com/user-attachments/assets/a647be27-9898-4bd4-9e48-c27cd9ebf5da)
 
 3. **Testing the Circuit:**
     1. Once all connections are made, plug in your Pico via the USB cable and copy the following code to the Arduino IDE. This is the same code from the blink example. We are going to modify it by changing the `LED_PIN` parameter to the pin number for the RED LED.
     2. Upload the code below by clicking on the top Menu "Upload".
     3. After testing the RED LED blinking, we can test the Green and Blue LEDs by changing the `LED_PIN` values to 21 and 20, respectively.
+
+### Testing on Mojobot Pico
+
+We will program the Connections are the Left LED with the pins descriptions as shown in the diagram. Connections internally are the same as described in the circuit above. We just need to upload the code to the robot no connections are necessary.
+
+![front](https://github.com/user-attachments/assets/e46fb3c8-ee9e-4c33-82e0-bceb53548a97)
 
 ```cpp
 // Define RGB LED pins
