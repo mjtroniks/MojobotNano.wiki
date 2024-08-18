@@ -16,6 +16,9 @@ In this tutorial, we'll learn how to use a line-detection sensor for tracking th
 1. **Infrared Sensors:**
    - Connect the left sensor to Pin D5 and the right sensor to Pin D4 on the Arduino Nano 33 BLE. Connect GND to the Arduino GND and VCC to 3V3 on the Arduino.
 
+![bottom](https://github.com/user-attachments/assets/f017095f-4e8f-4fe1-a9d4-de9b29bbfd9c)
+
+
 2. **LEDs:**
    - Connect the LEDs to the following pins on the Arduino Nano 33 BLE:
      - Left LEDs: Red to A2, Blue to A3, Green to D10
@@ -33,10 +36,11 @@ In this tutorial, we'll learn how to use a line-detection sensor for tracking th
 - **Pin Initialization:** We initialize pins for sensors and LEDs.
 - **Sensor Reading:** The `getTracking` function reads the states of the left and right sensors.
 - **Main Loop:**
-  - If the left sensor detects black (tracking_state == 1), the left LED is turned ON and the right LED OFF.
-  - If the right sensor detects black (tracking_state == 10), the right LED is turned ON and the left LED OFF.
-  - If both sensors detect black (tracking_state == 11), both LEDs are turned ON.
-
+  - If the left sensor detects black (tracking_state == 1), the left LED is turned ON (Red) and the right LED OFF .
+  - If the right sensor detects black (tracking_state == 10), the right LED is turned ON (Red) and the left LED OFF.
+  - If both sensors detect black (tracking_state == 11), both LEDs are turned ON(Green).
+  - If both sensors detect white (tracking_state == 00), both LEDs are turned ON(Yellow).
+![front](https://github.com/user-attachments/assets/602e22ea-06ab-4909-b2aa-57fe50b89390)
 ## Example Code
 
 ```cpp
