@@ -16,7 +16,8 @@ This tutorial explains how to control RGB LEDs using C++ on the Arduino Nano 33 
 - Connect the red, green, and blue pins of each RGB LED to PWM-capable pins on the Arduino Nano 33 BLE.
 - Ensure proper connections with resistors and jumper wires.
 
-![Double led_bb](https://github.com/mjtroniks/Mojobot/assets/91319956/95571ec8-9199-4b4a-a1ed-85f680ac8d14)
+![front](https://github.com/user-attachments/assets/5ce54b3a-6bb1-4b4c-bee9-47838f82836b)
+
 ![Arduino-Nano-33-BLE-Pinout](https://github.com/mjtroniks/Mojobot/assets/91319956/03d0e093-7ac4-4c03-9206-4dcfbd7754cb)
 
 ## Code Explanation
