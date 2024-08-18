@@ -37,13 +37,13 @@ The values for the pulse width modulation have been mapped from 0 to 255 (8 bit 
 
 In the example below we will experiment the speed set at 30 for left and right motors which corresponds to forward as described below.
 
-Stop         0
+Stop-----------------0
 
-Full Speed   100
+Full Speed-----------100
 
-Forward      Positive value from 1 to 100 (Minimum speed to move the motors typically above 10)
+Forward--------------Positive value from 1 to 100 (Minimum speed to move the motors typically above 10)
 
-Backward     Negative value from 1 to 100 (Minimum speed to move the motors typically above 10)
+Backward-------------Negative value from 1 to 100 (Minimum speed to move the motors typically above 10)
 
 
 ## Example Code
