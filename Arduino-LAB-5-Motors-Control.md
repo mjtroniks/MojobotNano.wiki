@@ -31,7 +31,8 @@ To follow this tutorial, you'll need the following components:
 
 ## Motors Control Parameters:
 
-- Motors speed limit 
+Motors speed limits:
+ 
 The values for the pulse width modulation have been mapped from 0 to 255(due to 8 bit ADC resolution 256 combinations in digital form) to 0 to 100 to have more manageable values.
 
 In the example below we will experiment the speed set at 30 for left and right motors which corresponds to forward as described below.
