@@ -50,7 +50,8 @@ The LED we are going to use is called a common cathode, meaning the longer leg i
 
 We will program the Connections are the Left LED with the pins descriptions as shown in the diagram. Connections internally are the same as described in the circuit above. We just need to upload the code to the robot no connections are necessary.
 
-![front](https://github.com/user-attachments/assets/e46fb3c8-ee9e-4c33-82e0-bceb53548a97)
+![front](https://github.com/user-attachments/assets/174cf239-2c81-4dd0-9611-aeaaafeb039e)
+
 
 ```cpp
 // Define RGB LED pins
