@@ -124,7 +124,7 @@ int blinkLed(int pin, int delayTime) {
 ### Results
 
 
-https://github.com/user-attachments/assets/ef95b890-afe7-4a1b-ae16-bed710cf744d
+https://github.com/user-attachments/assets/2dd0b695-00ed-4005-aeef-7dbeeb4ca6ae
 
 
 ## Conclusion
