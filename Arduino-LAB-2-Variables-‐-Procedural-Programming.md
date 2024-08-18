@@ -40,6 +40,10 @@ Make sure your Arduino IDE is set up and you're familiar with uploading sketches
 
 Connect each pin of the RGB LEDs to the specified pins on your Arduino Nano 33 BLE using appropriate resistors to limit current and prevent damage to the LEDs.
 
+
+![front](https://github.com/user-attachments/assets/342b7092-6734-42c9-91b7-0d2e6d240818)
+
+
 ## Arduino Sketch
 
 ```cpp
