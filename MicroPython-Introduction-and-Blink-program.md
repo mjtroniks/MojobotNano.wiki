@@ -1,17 +1,24 @@
 # Getting Started with MicroPython on Arduino Nano 33 BLE
-
+![top](https://github.com/user-attachments/assets/bde9b821-e4aa-4436-98a5-8baed3741cba)
 ## Installing MicroPython on Arduino Nano 33 BLE
 
 1. **Download MicroPython Installer:**
    - Visit the [Arduino Labs](https://labs.arduino.cc/en/labs/micropython-installer) website.
+![download installer](https://github.com/user-attachments/assets/68785f91-4ad7-462c-936d-bd1b7a7dd5b5)
+
    - Download and extract the MicroPython Installer package to a folder on your computer.
+![For windows](https://github.com/user-attachments/assets/0507ec05-8a3c-45bd-8a25-6c12aebba324)
+
 
 2. **Put Arduino Nano 33 BLE in Bootloader Mode:**
    - Double press the reset button on your Arduino Nano 33 BLE until the orange LED starts blinking slowly.
+https://github.com/user-attachments/assets/453cb7a9-d928-4133-85ea-539140c162d7
 
 3. **Flash MicroPython onto the Board:**
    - Run the MicroPython Installer you downloaded.
    - Follow the on-screen instructions to flash MicroPython onto your Arduino Nano 33 BLE.
+
+![micropython intaller](https://github.com/user-attachments/assets/9e6f6e04-608d-43cf-afe9-860cdea1038c)
 
 ## Setting Up Arduino Lab for MicroPython
 
@@ -21,14 +28,18 @@
 
 5. **Connect Your Arduino Nano 33 BLE:**
    - Open the Arduino Lab for MicroPython.
-   - Click "Connect" to establish a connection with your Arduino Nano 33 BLE.
+![ide](https://github.com/user-attachments/assets/59a7d827-c13e-4209-812b-2309082bf85b)
 
-![top](https://github.com/user-attachments/assets/bde9b821-e4aa-4436-98a5-8baed3741cba)
+   - Click "Connect" to establish a connection with your Arduino Nano 33 BLE.
+![port](https://github.com/user-attachments/assets/b080fd7c-3c93-4c8d-964e-7a2c2ba9d65f)
+
+
 
 ## Writing and Uploading the Blink Code
 
 6. **Write the Blink Code:**
    - In the editor, create a new Python script with the following code:
+![port](https://github.com/user-attachments/assets/0d8a0c1e-2b9b-4a51-a88b-bdf8c010fd24)
 
 ```python
 import machine
