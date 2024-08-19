@@ -23,6 +23,8 @@
    - Open the Arduino Lab for MicroPython.
    - Click "Connect" to establish a connection with your Arduino Nano 33 BLE.
 
+![top](https://github.com/user-attachments/assets/bde9b821-e4aa-4436-98a5-8baed3741cba)
+
 ## Writing and Uploading the Blink Code
 
 6. **Write the Blink Code:**
@@ -45,6 +47,10 @@ while True:
 Ensure your script is named main.py.
 Click "Upload" in the Arduino Lab for MicroPython to upload the script to your board.
 
+### Expected result:
+
+https://github.com/user-attachments/assets/3e1846d6-bcd3-44c8-9ef0-94f04e61c0ce
+
 ## Additional Notes
 
 No Installation Required for Arduino Lab IDE: You only need to extract the IDE files; no installation is necessary. Just run the IDE from the extracted folder.
@@ -52,3 +58,4 @@ No Installation Required for Arduino Lab IDE: You only need to extract the IDE f
 Ensure Proper File Naming: The MicroPython script must be named main.py and located in the correct directory for successful uploading.
 
 Now, your Arduino Nano 33 BLE should be blinking its onboard LED every second!
+
