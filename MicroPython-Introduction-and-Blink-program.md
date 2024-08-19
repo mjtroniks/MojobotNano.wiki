@@ -13,29 +13,20 @@
    - Run the MicroPython Installer you downloaded.
    - Follow the on-screen instructions to flash MicroPython onto your Arduino Nano 33 BLE.
 
-## Setting Up Arduino IDE with MicroPython Support
+## Setting Up Arduino Lab for MicroPython
 
-4. **Install Arduino IDE:**
-   - Download and install the latest version of the [Arduino IDE](https://www.arduino.cc/en/software) on your computer.
+4. **Download and Extract Arduino Lab for MicroPython:**
+   - Visit the [Arduino Lab for MicroPython](https://labs.arduino.cc/en/labs/micropython) page.
+   - Download the lightweight editor for MicroPython and extract it to a folder.
 
-5. **Install the Board Package:**
-   - Open the Arduino IDE.
-   - Go to "File" > "Preferences."
-   - In the "Additional Boards Manager URLs" field, add the following URL:
-     ```
-     https://downloads.arduino.cc/packages/package_index.json
-     ```
-   - Click "OK."
-   - Go to "Tools" > "Board" > "Boards Manager."
-   - Search for "Arduino Mbed OS Nano Boards" and click "Install."
+5. **Connect Your Arduino Nano 33 BLE:**
+   - Open the Arduino Lab for MicroPython.
+   - Click "Connect" to establish a connection with your Arduino Nano 33 BLE.
 
-6. **Select Arduino Nano 33 BLE Board:**
-   - Go to "Tools" > "Board" and select "Arduino Nano 33 BLE."
+## Writing and Uploading the Blink Code
 
-## Writing the Blink Code
-
-7. **Write the Blink Code:**
-   - Create a new Python script with the following code:
+6. **Write the Blink Code:**
+   - In the editor, create a new Python script with the following code:
 
 ```python
 import machine
