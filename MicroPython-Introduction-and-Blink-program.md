@@ -39,3 +39,16 @@ while True:
     time.sleep(1)  # Wait for 1 second
     led.off()  # Turn the LED off
     time.sleep(1)  # Wait for 1 second
+```
+7. **Upload the Script:**
+
+Ensure your script is named main.py.
+Click "Upload" in the Arduino Lab for MicroPython to upload the script to your board.
+
+## Additional Notes
+
+No Installation Required for Arduino Lab IDE: You only need to extract the IDE files; no installation is necessary. Just run the IDE from the extracted folder.
+
+Ensure Proper File Naming: The MicroPython script must be named main.py and located in the correct directory for successful uploading.
+
+Now, your Arduino Nano 33 BLE should be blinking its onboard LED every second!
