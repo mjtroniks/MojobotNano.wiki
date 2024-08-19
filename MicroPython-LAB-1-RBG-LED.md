@@ -55,14 +55,16 @@ We just need to upload the code to the robot; no connections are necessary.
 
 ![front](https://github.com/user-attachments/assets/174cf239-2c81-4dd0-9611-aeaaafeb039e)
 
+
+### Left led control
 ```python
 import machine
 import time
 
 # Define RGB LED pins
-red = machine.Pin(A2, machine.Pin.OUT)
-green = machine.Pin(10, machine.Pin.OUT)
-blue = machine.Pin(A3, machine.Pin.OUT)
+red = machine.Pin(30, machine.Pin.OUT)
+green = machine.Pin(34, machine.Pin.OUT)
+blue = machine.Pin(29, machine.Pin.OUT)
 
 def set_color(r, g, b):
     red.value(r)
