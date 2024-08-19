@@ -51,7 +51,7 @@ import machine
 from machine import Pin, PWM
 from time import sleep
 
-# Define motor pins
+# Define motor pins for Motor 1 (Left) and Motor 2 (Right)
 motor1_pwm_pin = 37
 motor1_dir_pin = 36
 motor2_pwm_pin = 38
@@ -65,11 +65,12 @@ pwm_motor1.freq(frequency)
 pwm_motor2.freq(frequency)
 
 def motors_speed(left_speed, right_speed):
-    # Set direction for Motor 1 based on speed
+    # Set direction for Motor 1 (Left)
     motor1_dir = Pin(motor1_dir_pin, Pin.OUT)
-    motor2_dir = Pin(motor2_dir_pin, Pin.OUT)
-
     motor1_dir.value(1 if left_speed > 0 else 0)
+
+    # Set direction for Motor 2 (Right)
+    motor2_dir = Pin(motor2_dir_pin, Pin.OUT)
     motor2_dir.value(1 if right_speed > 0 else 0)
 
     # Convert speed to PWM duty cycle (0-65535 for MicroPython)
