@@ -13,6 +13,7 @@
 2. **Put Arduino Nano 33 BLE in Bootloader Mode:**
    - Double press the reset button on your Arduino Nano 33 BLE until the orange LED starts blinking slowly.
 
+https://github.com/user-attachments/assets/453cb7a9-d928-4133-85ea-539140c162d7
 
 3. **Flash MicroPython onto the Board:**
    - Run the MicroPython Installer you downloaded.
