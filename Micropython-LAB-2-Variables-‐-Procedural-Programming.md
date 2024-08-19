@@ -62,3 +62,15 @@ while True:
     # Set both LEDs to Green
     set_color(0, 1, 0, 1)
     time.sleep(1)
+
+```
+## Testing the Circuit
+
+### Upload the Code: 
+
+Connect your Arduino Nano 33 BLE via USB, open the MicroPython IDE, and upload the code.
+### Observe the LEDs: 
+
+Both left and right LEDs should alternate between red and green colors.
+
+Note that the blue LEDs are not used in this setup due to pin conflicts.
