@@ -7,7 +7,8 @@
 ![download installer](https://github.com/user-attachments/assets/68785f91-4ad7-462c-936d-bd1b7a7dd5b5)
 
    - Download and extract the MicroPython Installer package to a folder on your computer.
-![For windows](https://github.com/user-attachments/assets/0507ec05-8a3c-45bd-8a25-6c12aebba324)
+
+![For windows](https://github.com/user-attachments/assets/8fe5737f-b750-4e79-9853-68c8aacb121d)
 
 
 2. **Put Arduino Nano 33 BLE in Bootloader Mode:**
