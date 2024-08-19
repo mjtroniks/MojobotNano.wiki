@@ -50,18 +50,19 @@ while True:
     time.sleep(1)
 ```
 
-### Testing the Circuit:
-## Upload the Code:
+## Testing the Circuit:
+
+### Upload the Code:
 
 Use the [Arduino Lab for MicroPython](https://labs.arduino.cc/en/labs/micropython) to upload the script to your Arduino Nano 33 BLE.
 
 Click "Connect" and then "Upload" after writing the code.
 
-## Observe the RGB LED:
+### Observe the RGB LED:
 
 The RGB LED should cycle through red, green, and blue colors.
 
-## Additional Notes:
+### Additional Notes:
 
 Adjusting Colors: You can mix colors by changing the set_color() function parameters. For example, set_color(1, 1, 0) will produce yellow.
 Now you have successfully built and tested your first RGB LED circuit using Arduino Nano 33 BLE and MicroPython!
