@@ -11,9 +11,9 @@ In this exercise, we'll be illuminating an RGB LED, which stands for Red, Green,
 Our objective is to power an RGB LED connected to the Arduino Nano 33 BLE. The RGB LED has four legs, with one for each color (red, green, blue), and a common anode or cathode. 
 The LED we are going to use is called a common cathode, meaning the longer leg in the LED has to be connected to ground. The other connections are as follows:
  
-- RED: pin 22
-- GREEN: pin 21
-- BLUE: pin 20
+- RED: pin A2
+- GREEN: pin 10
+- BLUE: pin A3
 
 ![common cathode led](https://github.com/mjtroniks/Mojobot/assets/91319956/b2e0762e-d196-4860-862c-009f3b93c82d)
 
@@ -53,9 +53,9 @@ import machine
 import time
 
 # Define RGB LED pins
-red = machine.Pin(22, machine.Pin.OUT)
-green = machine.Pin(21, machine.Pin.OUT)
-blue = machine.Pin(20, machine.Pin.OUT)
+red = machine.Pin(A2, machine.Pin.OUT)
+green = machine.Pin(10, machine.Pin.OUT)
+blue = machine.Pin(A3, machine.Pin.OUT)
 
 def set_color(r, g, b):
     red.value(r)
