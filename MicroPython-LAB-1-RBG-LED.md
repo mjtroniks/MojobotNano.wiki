@@ -11,12 +11,12 @@ In this exercise, we'll be illuminating an RGB LED, which stands for Red, Green,
 Our objective is to power an RGB LED connected to the Arduino Nano 33 BLE. The RGB LED has four legs, with one for each color (red, green, blue), and a common anode or cathode. 
 The LED we are going to use is called a common cathode, meaning the longer leg in the LED has to be connected to ground. The other connections are as follows:
  
-Left
+Left LED
 - RED: pin 30
 - GREEN: pin 34
 - BLUE: pin 29
 
-right
+Right LED
 - RED: pin 33
 - GREEN: pin 3
 - BLUE: pin 2
