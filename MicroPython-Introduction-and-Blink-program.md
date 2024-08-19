@@ -41,7 +41,8 @@ https://github.com/user-attachments/assets/453cb7a9-d928-4133-85ea-539140c162d7
 
 6. **Write the Blink Code:**
    - In the editor, create a new Python script with the following code:
-![port](https://github.com/user-attachments/assets/0d8a0c1e-2b9b-4a51-a88b-bdf8c010fd24)
+
+![upload](https://github.com/user-attachments/assets/1b63d9d0-a957-4c55-a961-164deacfcb33)
 
 ```python
 import machine
