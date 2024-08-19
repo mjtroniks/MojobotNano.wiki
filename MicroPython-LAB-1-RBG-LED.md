@@ -19,7 +19,7 @@ Left
 right
 - RED: pin 33
 - GREEN: pin 3
-- BLUE: pin -- not available
+- BLUE: pin 2
 
 
 ![common cathode led](https://github.com/mjtroniks/Mojobot/assets/91319956/b2e0762e-d196-4860-862c-009f3b93c82d)
