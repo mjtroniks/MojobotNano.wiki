@@ -1,5 +1,3 @@
-# Tutorial: Advanced Obstacle Avoidance with Gyroscope, Accelerometer, and Ultrasonic Sensor
-
 ## Introduction
 
 In this tutorial, we will develop an advanced obstacle avoidance system for a robot using the Arduino Nano 33 BLE. This project combines the use of a gyroscope, accelerometer, and ultrasonic sensor to navigate a maze while avoiding obstacles and handling collisions. The robot can correct its heading to maintain a straight path, detect collisions, and make decisions based on distance measurements.
