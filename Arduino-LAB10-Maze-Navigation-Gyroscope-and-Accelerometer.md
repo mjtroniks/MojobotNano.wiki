@@ -1,5 +1,5 @@
 ## Introduction
-In this tutorial, we will guide you through creating a basic navigation system for a robot using the gyroscope and accelerometer sensors available in the Arduino Nano 33 BLE. The robot will be able to move forward in a straight line while maintaining its direction and adjusting for small drifts. We will also include basic collision detection based on the accelerometer data.
+In this tutorial, we will guide you through creating a basic navigation system for a robot using the gyroscope and accelerometer sensors available in the Arduino Nano 33 BLE. The robot will be able to move forward in a straight line while maintaining its direction and adjusting for small drifts. 
 
 ## Hardware Components
 - Arduino Nano 33 BLE
