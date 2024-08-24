@@ -153,6 +153,7 @@ void loop() {
     // Add a small delay to avoid too frequent updates
     delay(10);
 }
+
 ```
 ### Navigation Overview
 The robot uses the gyroscope to maintain its heading (direction) and the accelerometer to track its position. By combining data from these sensors, the robot can correct its path and move forward in a straight line, adjusting for any drifts.
