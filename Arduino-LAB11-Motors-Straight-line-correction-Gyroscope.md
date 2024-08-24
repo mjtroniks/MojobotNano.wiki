@@ -1,5 +1,3 @@
-# Tutorial: Maintaining Straight Line Navigation with Heading Correction Using Arduino Nano 33 BLE
-
 ## Introduction
 In this tutorial, you will learn how to implement straight-line navigation for a robot using the gyroscope sensor available on the Arduino Nano 33 BLE. The robot will maintain a set speed while correcting its heading to avoid veering off course. The code includes ultrasonic distance sensing to stop the robot if an obstacle is detected.
 
