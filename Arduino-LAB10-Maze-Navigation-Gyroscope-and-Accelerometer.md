@@ -13,6 +13,9 @@ In this tutorial, we will guide you through creating a basic navigation system f
   - Connect Motor 1 Direction to Pin 8
   - Connect Motor 2 PWM to Pin 6
   - Connect Motor 2 Direction to Pin 9
+![back](https://github.com/user-attachments/assets/a22765b2-a606-4491-94d1-b45b940a790d)
+
+
 - **Power Supply:**
   - Connect the motor driver to an appropriate power supply.
 - **Arduino Nano 33 BLE:**
