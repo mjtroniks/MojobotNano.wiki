@@ -14,7 +14,7 @@
   <summary>LABs 1-4: Basic Concepts</summary>
   <ul>
     <li><a href="Arduino-LAB-1-RGB-LED">LAB 1: RGB LED</a></li>
-    <li><a href="Arduino-LAB-2-Variables-Procedural-Programming">LAB 2: Variables ‐ Procedural Programming</a></li>
+    <li><a href="Arduino-LAB-2-Variables-Procedural-Programming">Arduino-LAB-2-Variables-Procedural-Programming</a></li>
     <li><a href="Arduino-LAB-3-Controlling-Multiple-LEDs">LAB 3: Controlling Multiple LEDs</a></li>
     <li><a href="Arduino-LAB-4-Functions">LAB 4: Functions</a></li>
   </ul>
