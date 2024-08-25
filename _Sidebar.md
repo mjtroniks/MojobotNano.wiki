@@ -38,7 +38,7 @@
     <li><a href="Arduino-LAB11-Motors-Straight-line-correction-Gyroscope">LAB 11: Motors Straight Line Correction with Gyroscope</a></li>
     <li><a href="Arduino-LAB13-Maze-Navigation-with-Arduino-Nano-33-BLE-Using-Gyroscope-and-Ultrasonic-Sensor">LAB 13: Maze Navigation with Arduino Nano 33 BLE Using Gyroscope and Ultrasonic Sensor</a></li>
     <li><a href="Arduino-LAB14-Collision-Detection-and-Avoidance-with-Arduino-Nano-33-BLE-Using-IMU">LAB 14: Collision Detection and Avoidance with Arduino Nano 33 BLE Using IMU</a></li>
-    <li><a href="Arduino-LAB15-Advanced-Obstacle-Avoidance-with-Gyroscope-Accelerometer-and-Ultrasonic-Sensor">LAB 15: Advanced Obstacle Avoidance with Gyroscope, Accelerometer, and Ultrasonic Sensor</a></li>
+    <li><a href="Arduino-LAB15-Advanced-Obstacle-Avoidance-with-Gyroscope,-Accelerometer,-and-Ultrasonic-Sensor">LAB 15: Advanced Obstacle Avoidance with Gyroscope, Accelerometer, and Ultrasonic Sensor</a></li>
     <li><a href="Arduino-LAB16-Line-Following-and-Obstacle-Avoidance">LAB 16: Line Following and Obstacle Avoidance</a></li>
   </ul>
 </details>
